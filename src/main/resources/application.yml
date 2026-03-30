@@ -1,0 +1,23 @@
+server:
+  port: 8585
+
+spring:
+  application:
+    name: api-gateway
+
+data-service:
+  url: http://localhost:8989
+
+jwt:
+  secret: q3Vx9YpK8Z2v7Wn8rL1Qm5Xc9T2yF6HjK8Lp0aBcDeF=
+  expiration-ms: 86400000
+feign:
+  client:
+    config:
+      default:
+        connectTimeout: 5000
+        readTimeout: 5000
+        loggerLevel: full
+logging:
+  level:
+    com.lms.gateway: DEBUG
